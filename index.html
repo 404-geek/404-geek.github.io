@@ -187,7 +187,7 @@
                             <span class="timeline-date">Aug 2025 — Present · Remote</span>
                         </div>
                         <ul class="timeline-list">
-                            <li>Built a slot reservation service for radiopharmaceutical dose delivery that absorbs a 3K+ requests/sec morning rush as 10K+ clinical technicians race for early slots; idempotency keys drop duplicate retries and optimistic concurrency control eliminates double bookings.</li>
+                            <li>Built a slot reservation service for radiopharmaceutical dose delivery that absorbs a 3K+ requests/sec morning rush as 10K+ clinical technicians race for early slots; idempotency keys drop duplicate retries and optimistic concurrency control eliminates double bookings; deployed via ArgoCD and monitored with CloudWatch.</li>
                             <li>Built a patient context service for adverse event classification that retrieves live medical history and redacts PII before model input, serving context in ~3 ms across 8K+ cases/day.</li>
                             <li>Built a citation verification layer for LLM-based adverse event classification that deterministically checks each citation exists and is permitted in model context, then uses a small model to confirm it supports the claim, letting ~70% of cases (~5.6K/day) bypass manual review.</li>
                             <li>Built Python transformers mapping 8K+ cases/day to MuleSoft and Veeva formats; reviewed ~20 PRs for downstream stages.</li>
@@ -216,7 +216,7 @@
                             <span class="timeline-date">Aug 2019 — May 2023 · Bengaluru, India</span>
                         </div>
                         <ul class="timeline-list">
-                            <li>Led a team of 5–6 engineers delivering DevOps automation, monitoring, and authentication/authorization features; hired ~5 engineers and drove technical design, code reviews, and mentoring alongside the CTO.</li>
+                            <li>Led a team of 5–6 engineers delivering DevOps automation, monitoring (ELK, Prometheus, CloudWatch), and authentication/authorization features; hired ~5 engineers and drove technical design, code reviews, and mentoring alongside the CTO.</li>
                             <li>Built the backend from scratch (Python, FastAPI, PostgreSQL) for an AI writing assistant recommending tone, emotion, and concision improvements, scaling to 100K+ registered users and 30K+ daily actives.</li>
                             <li>Built an OAuth 2.0 service and developer portal letting ~20 B2B customers embed our recommendation APIs, driving ~20% of revenue.</li>
                             <li>Designed a Git-like text versioning system using snapshots and incremental deltas that sends only changed chunks on every save, cutting payloads from up to ~10 MB to a few KB and letting any lost chunk be restored from the last snapshot.</li>
@@ -306,7 +306,7 @@
                 </div>
                 <div class="skill-block">
                     <h3>Cloud &amp; DevOps</h3>
-                    <p>AWS (S3, Lambda), Google Cloud Platform, Docker, Kubernetes, Terraform, Jenkins, GitHub Actions, CI/CD</p>
+                    <p>AWS (S3, Lambda), Google Cloud Platform, Docker, Kubernetes, Terraform, Jenkins, GitHub Actions, ArgoCD, CI/CD</p>
                 </div>
                 <div class="skill-block">
                     <h3>Databases</h3>
@@ -314,7 +314,7 @@
                 </div>
                 <div class="skill-block">
                     <h3>Distributed Systems &amp; Observability</h3>
-                    <p>Apache Kafka, Temporal, Microservices, Prometheus, Grafana</p>
+                    <p>Apache Kafka, Temporal, Microservices, Prometheus, Grafana, ELK, CloudWatch</p>
                 </div>
                 <div class="skill-block">
                     <h3>Education</h3>
