@@ -187,7 +187,7 @@
                             <span class="timeline-date">Aug 2025 — Present · Remote</span>
                         </div>
                         <ul class="timeline-list">
-                            <li>Proactively wrote the design doc and built a slot reservation service for radiopharmaceutical dose delivery that absorbs a 3K+ requests/sec morning rush as 10K+ clinical technicians race for early slots; idempotency keys drop duplicate retries and optimistic concurrency control eliminates double bookings.</li>
+                            <li>Built a slot reservation service for radiopharmaceutical dose delivery that absorbs a 3K+ requests/sec morning rush as 10K+ clinical technicians race for early slots; idempotency keys drop duplicate retries and optimistic concurrency control eliminates double bookings.</li>
                             <li>Built a patient context service for adverse event classification that retrieves live medical history and redacts PII before model input, serving context in ~3 ms across 8K+ cases/day.</li>
                             <li>Built a citation verification layer for LLM-based adverse event classification that deterministically checks each citation exists and is permitted in model context, then uses a small model to confirm it supports the claim, letting ~70% of cases (~5.6K/day) bypass manual review.</li>
                             <li>Built Python transformers mapping 8K+ cases/day to MuleSoft and Veeva formats; reviewed ~20 PRs for downstream stages.</li>
